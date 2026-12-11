@@ -1,0 +1,30 @@
+[project]
+name = "model-prices-mcp"
+version = "0.1.0"
+description = "MCP server with live API prices for 400+ AI models (Claude, GPT, Gemini, Llama, DeepSeek and more) and cost estimates for any prompt."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.10"
+authors = [{ name = "Burrak AI" }]
+keywords = ["mcp", "model context protocol", "llm", "pricing", "tokens", "openrouter", "ai cost"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "Operating System :: OS Independent",
+  "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+dependencies = ["mcp>=1.27,<2", "httpx>=0.27"]
+
+[project.urls]
+Homepage = "https://burrakai.com/tools/token-counter"
+Repository = "https://github.com/Burrak-AI/model-prices-mcp"
+
+[project.scripts]
+model-prices-mcp = "model_prices_mcp.server:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/model_prices_mcp"]
