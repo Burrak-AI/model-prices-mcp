@@ -1,5 +1,7 @@
 # AI Model Prices MCP server
 
+[![Burrak-AI/model-prices-mcp MCP server](https://glama.ai/mcp/servers/Burrak-AI/model-prices-mcp/badges/score.svg)](https://glama.ai/mcp/servers/Burrak-AI/model-prices-mcp)
+
 An [MCP](https://modelcontextprotocol.io) server that gives your AI assistant **live API prices for 400+ models**
 (Claude, GPT, Gemini, Llama, DeepSeek, Qwen, Mistral, Grok and more) and estimates what a prompt will cost on each.
 
@@ -52,6 +54,12 @@ Or run it locally:
 git clone https://github.com/Burrak-AI/model-prices-mcp && cd model-prices-mcp
 uv run model-prices-mcp
 ```
+
+## Try it on Glama
+
+The server is listed on [Glama](https://glama.ai/mcp/servers/Burrak-AI/model-prices-mcp), where you can browse its
+tools, check its quality score and test it online with the [MCP Inspector](https://glama.ai/mcp/inspector) before
+installing.
 
 ## Notes
 - Prices are what OpenRouter lists, which usually match the provider's own list price. Check the provider for
